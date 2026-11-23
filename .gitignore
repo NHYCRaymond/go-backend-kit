@@ -68,3 +68,19 @@ temp/
 
 # Cache
 .cache/
+# --- 构建产物（勿入库）---
+/hub
+/main
+/tui
+**/distributed/hub/hub
+**/distributed/node/node
+**/tui/tui
+*.ar
+*.o
+
+# --- 内部资料 / 环境相关（勿入库）---
+*.docx
+*.doc
+vllm-loadbalancer.conf
+test-vllm-lb.sh
+vLLM网关接入文档*
